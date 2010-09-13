@@ -1,8 +1,8 @@
-
 # git the code
 # python bootstrap.py
 # bin/buildout
-# bin/django syncdb
+# bin/django syncdb --migrate
+# bin/django loaddata full_data.json
 # bin/django runserver
 # and you're up and running
 
@@ -16,3 +16,50 @@ python-django-doc python-psycopg2
 </pre>
 
 This was tested on Ubuntu 9.10 Server (Karmic Koala)
+
+h3. Switching from sqlite3 to postgres or mysql 
+
+Note that if you've tried the system with sqlite3 and you now want to move to a real database such as PostgreSQL, or perhaps to MySQL, you will need to do the following:
+
+# Create a database (Character set: UTF8), and create a user + password for the database.
+# Make sure the database is accessible with the above credentials and settings
+# Modify the file src/knesset/settings.py to specify the database settings
+# Perform steps 4 and 5 above
+
+h3. Sample Apache Site Configuration
+
+Assumptions:
+
+* The site was extracted in your home directory
+* Your username and group are *foo* and *bar* respectively
+* You are using Ubuntu or Debian
+* We will create this configuration file in /etc/apache2/sites-available/oknesset
+
+Here's a sample file to get you started quickly with wsgi.
+
+<pre>
+<VirtualHost *:80>
+        ServerAdmin foo@bar.com
+        ServerName mycoolserver.com
+	#ServerAlias www.mycoolserver.com
+	Alias /static /home/foo/Open-Knesset/static
+	LogLevel warn
+	WSGIScriptReloading on
+	WSGIDaemonProcess tzafim.org processes=2 maximum-requests=500 threads=1 user=foo group=bar
+	WSGIProcessGroup tzafim.org
+	WSGIScriptAlias / /home/foo/Open-Knesset/deploy/knesset_wsgi.py
+	<Directory /home/food/Open-Knesset/static>
+		Order deny,allow
+		Allow from all
+	</Directory>
+</VirtualHost>
+</pre>
+
+Now enable the site and restart Apache:
+
+<pre>
+a2ensite oknesset
+service apache2 restart
+</pre>
+
+You may now access *http://mycoolserver.com* and play around with the site
