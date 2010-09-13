@@ -1,6 +1,7 @@
 h1. Technical stuff
 # use buildout
 # internationalization _
+# get rid of the SQL statements in the ETL part that make us use mySQL. ( [[ETL]] )
 
 h1. UI / Website
 # separate user site from admin site (maybe use databrowse)
