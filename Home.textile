@@ -4,4 +4,4 @@ The project's goal is to make the israeli Knesset more transparent. this will be
 
 The first phase uses data crawled from http://www.knesset.gov.il/vote/heb/vote_search.asp to show basic statistics of members and parties of the knesset.
 
-[[todo list]], until we decide on a more appropriate place to manage the project.
+[[todo-list]], until we decide on a more appropriate place to manage the project.
