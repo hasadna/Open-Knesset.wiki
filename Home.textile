@@ -8,5 +8,5 @@ The first phase uses data collected from "the Knesset website":http://www.knesse
 
 h2. Chapters 
 
-* [[Crowd-Tagging]]
-* [[Email Notifications]]
+* "Crowd-Tagging":Crowed-Tagging
+* "Email Notifications":email-notifications
