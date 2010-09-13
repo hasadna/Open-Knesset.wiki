@@ -1,0 +1,5 @@
+# git the code
+# run manage.py syncdb
+# run update_db.py - this should take some time (~1hour) as it parses all the data from the .gz files, makes some transformations and populates the db, and not very efficiently...
+# run manage.py runserver
+# and you're up and running
