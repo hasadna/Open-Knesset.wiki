@@ -1,4 +1,5 @@
 # git the code
+# create a mysql db called knesset with user knesset and pass 123456, or edit the details in the end of settings.py (add a host specific "if" clause)
 # run manage.py syncdb
 # run update_db.py - this should take some time (~1hour) as it parses all the data from the .gz files, makes some transformations and populates the db, and not very efficiently...
 # run manage.py runserver
