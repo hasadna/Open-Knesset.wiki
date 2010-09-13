@@ -20,7 +20,7 @@ h1. Data sources
 # check "this":http://www.mevaker.gov.il/serve/default.asp for interesting data
 # check "this":http://www.mqg.org.il/%D7%94%D7%99%D7%9B%D7%9C%D7%94%D7%AA%D7%94%D7%99%D7%9C%D7%94/%D7%90%D7%91%D7%99%D7%A8%D7%99%D7%90%D7%99%D7%9B%D7%95%D7%AA%D7%94%D7%A9%D7%9C%D7%98%D7%95%D7%9F/%D7%90%D7%91%D7%99%D7%A8%D7%99%D7%90%D7%99%D7%9B%D7%95%D7%AA%D7%94%D7%A9%D7%9C%D7%98%D7%95%D7%9F2009/tabid/479/Default.aspx for interesting data
 # check "this":http://www.mqg.org.il/%D7%9E%D7%90%D7%92%D7%A8%D7%9E%D7%99%D7%93%D7%A2/%D7%90%D7%95%D7%AA%D7%A7%D7%9C%D7%95%D7%9F/tabid/522/Default.aspx for interesting data
-# get the data in a less "duct tape" way - convince the knesset to publish an API (yea right)
+# get the data in a less "duct tape" way - convince the knesset to publish an API (yea right) [well actually the knesset is "preparing for this":http://www.info.gov.il/nr/exeres/42ABA72D-B9DA-4457-ABFA-B4F3729A8CCE.htm !  - jon]
 # add data about each vote. maybe link to the PDF of the law.
 
 h1. Data 
