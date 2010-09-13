@@ -10,6 +10,7 @@ h1. UI / Website
 # user's ability to add comment on vote
 # user's ability to add topic to a vote 
 # user's defines new topic
+# user can "Star" objects, and get notified when something happens
 
 h1. Data sources
 # make the ETL process run in deltas (currently it deletes everything and run from the beginning)
