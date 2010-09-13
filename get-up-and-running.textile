@@ -1,10 +1,12 @@
-# git the code
+# git the code 
 # python bootstrap.py
 # bin/buildout
 # bin/django syncdb --migrate
 # bin/django loaddata full_data.json
 # bin/django runserver
 # and you're up and running
+
+(note: @bin/test@ is currently broken; if this works, there's your test!)
 
 h3. Ubuntu Dependencies
 
@@ -63,3 +65,15 @@ service apache2 restart
 </pre>
 
 You may now access *http://mycoolserver.com* and play around with the site
+
+h3. Upgrades from old code
+
+If you've built this project several months ago, it's safer to run the following: 
+
+<pre>
+rm -rf parts/ eggs/  bin/ downloads/ src/Open_Knesset.egg-info/ develop-eggs/ 
+</pre>
+
+*Don't* sudo-run this in yout root directory :-)
+
+Those directories are not tracked (they're in @.gitignore@), and erasing them before you checkout the files makes sure you get the latest versions of all eggs and parts.
