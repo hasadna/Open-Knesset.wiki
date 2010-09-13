@@ -1,4 +1,4 @@
-Welcome to the Open-Knesset wiki!
+*Welcome to the Open-Knesset wiki!*
 
 The project's goal is to make the Israeli Knesset more transparent, by using knesset members' voting data available from the knesset web site, but presenting it in a simpler and more exploratory way. In addition, users will be able to share their opinion on specific votes, members, parties, etc.
 
