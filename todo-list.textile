@@ -1,0 +1,22 @@
+h1. Technical stuff
+# use buildout
+# internationalization _
+
+h1. UI / Website
+# separate user site from admin site (maybe use databrowse)
+# add images of members and parties
+# user login using google/facebook connect
+# user's ability to add comment on vote
+# user's ability to add topic to a vote 
+# user's defines new topic
+
+h1. Data sources
+# make the ETL process run in deltas (currently it deletes everything and run from the beginning)
+# start parsing the data from http://knesset.gov.il/presence/heb/PresentList.aspx 
+# get the data in a less "duct tape" way - convince the knesset to publish an API (yea right)
+# add data about each vote. maybe link to the PDF of the law.
+
+h1. Data 
+# classify/rank the "interesting" votes (votes that did not pass unanimously for example)
+# rank member's voting for each topic
+# rank parties according to their member's scores
