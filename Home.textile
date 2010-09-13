@@ -1,6 +1,6 @@
 Welcome to the Open-Knesset wiki!
 
-Kick-off meeting will be held at the week of the 9th of August. we use "doodle":http://www.doodle.com/fuznpv6h7k7fbrre to decide what time is best for most people. enter and vote if you want to come.
+Kick-off meeting will be held on Thursday the 13th of August 8:00 PM at Cafe Henrietta on 186 Arlozerov St Tel Aviv.
 
 The project's goal is to make the israeli Knesset more transparent, by using knesset members' voting data available from the knesset, but presenting it in a simpler and more exploratory way. In addition, users will be able to share their opinion on specific votes, members, parties, etc.
 
