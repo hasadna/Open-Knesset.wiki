@@ -1,8 +1,8 @@
-This page is about how site's users will tag laws. The current focus is on creating a crowed sourcing app that will encourage user votes. The app will encourage the user to tag votes and vote on them. The app will also process all votes to create and update a set of _consensus_ tags.
+This page is about how site's users will tag laws. The current focus is on creating a crowd sourcing app that will encourage user votes. The app will encourage the user to tag votes and vote on them. The app will also process all votes to create and update a set of _consensus_ tags.
 
 h2. User Scenario
 
-Out user is a talkbeckist. He's a guy in a boring job, where he sits by the computer and tells the world what he thinks through nrg, ynet, walla, etc. talkbacks and different online forums - such as Tapuz and the marker cafe. Our user is smart. He is sure of it, and as the user is always right, we have to accept that he's smart.
+Out user is a talkbackist. He's a guy in a boring job, where he sits by the computer and tells the world what he thinks through nrg, ynet, walla, etc. talkbacks and different online forums - such as Tapuz and the marker cafe. Our user is smart. He is sure of it, and as the user is always right, we have to accept that he's smart.
 
 h3. User checks for news
 
