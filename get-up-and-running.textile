@@ -6,8 +6,6 @@
 # bin/django runserver
 # and you're up and running
 
-(note: @bin/test@ is currently broken; if this works, there's your test!)
-
 h3. Ubuntu Dependencies
 
 Before you can properly build the project you may want to install certain packages, by running the following:
