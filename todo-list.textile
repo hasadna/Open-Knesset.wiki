@@ -27,3 +27,6 @@ h1. Data
 # classify/rank the "interesting" votes (votes that did not pass unanimously for example)
 # rank member's voting for each topic
 # rank parties according to their member's scores
+
+h1. Twitter
+# change "if its Greek to you" to "if it's Greek to you" or "if it is Greek to you" in the http://twitter.com/OKnesset bio.
