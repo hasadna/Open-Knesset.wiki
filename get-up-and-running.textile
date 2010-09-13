@@ -1,4 +1,3 @@
-h2. Get up and running
 
 # git the code
 # python bootstrap.py
@@ -7,12 +6,13 @@ h2. Get up and running
 # bin/django runserver
 # and you're up and running
 
-h2. Ubuntu Dependencies
+h3. Ubuntu Dependencies
 
 Before you can properly build the project you may want to install certain packages, by running the following:
 
 <pre>
-sudo apt-get install python2.6-dev git-core django python-django python-django-doc python-psycopg2
+sudo apt-get install python2.6-dev git-core django python-django \
+python-django-doc python-psycopg2
 </pre>
 
 This was tested on Ubuntu 9.10 Server (Karmic Koala)
