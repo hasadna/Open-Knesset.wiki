@@ -1,32 +1,18 @@
-h1. Technical stuff
-# use buildout
-# internationalization _
-# get rid of the SQL statements in the ETL part that make us use mySQL. ( [[ETL]] )
-
 h1. UI / Website
-# separate user site from admin site (maybe use databrowse)
-# add images of members and parties
-# user login using google/facebook connect
-# user's ability to add comment on vote
-# user's ability to add topic to a vote 
-# user's defines new topic
-# user can "Star" objects, and get notified when something happens
+# Permissions - use "verified_email" group, specifically when sending email notification
+# activity stream - add actions to relevant objects
+# sort public profile annotations by content_type, object_id
+# use '|mk_card' in all templates displaying member name
+# define a preliminary set of badges 
+# fix annotations - posiition anotation next to highlighted text and post-POST redirect there
+# activate & test email notifications on dev
+# permalink display - should work like djangoproject.com
+# add support for contrib.messages to notify users of the new version
+# committee participants
 
 h1. Data sources
-# make the ETL process run in deltas (currently it deletes everything and run from the beginning)
-## download delta - done
-## load into DB - need to add "knesset_id" attribute to vote model. then we can check the highest loaded id, and skip up to there.
 # start parsing the data from http://knesset.gov.il/presence/heb/PresentList.aspx 
 # check "this":http://www.mevaker.gov.il/serve/default.asp for interesting data
 # check "this":http://www.mqg.org.il/%D7%94%D7%99%D7%9B%D7%9C%D7%94%D7%AA%D7%94%D7%99%D7%9C%D7%94/%D7%90%D7%91%D7%99%D7%A8%D7%99%D7%90%D7%99%D7%9B%D7%95%D7%AA%D7%94%D7%A9%D7%9C%D7%98%D7%95%D7%9F/%D7%90%D7%91%D7%99%D7%A8%D7%99%D7%90%D7%99%D7%9B%D7%95%D7%AA%D7%94%D7%A9%D7%9C%D7%98%D7%95%D7%9F2009/tabid/479/Default.aspx for interesting data
 # check "this":http://www.mqg.org.il/%D7%9E%D7%90%D7%92%D7%A8%D7%9E%D7%99%D7%93%D7%A2/%D7%90%D7%95%D7%AA%D7%A7%D7%9C%D7%95%D7%9F/tabid/522/Default.aspx for interesting data
 # get the data in a less "duct tape" way - convince the knesset to publish an API (yea right) [well actually the knesset is "preparing for this":http://www.info.gov.il/nr/exeres/42ABA72D-B9DA-4457-ABFA-B4F3729A8CCE.htm !  - jon]
-# add data about each vote. maybe link to the PDF of the law.
-
-h1. Data 
-# classify/rank the "interesting" votes (votes that did not pass unanimously for example)
-# rank member's voting for each topic
-# rank parties according to their member's scores
-
-h1. Twitter
-# change "if its Greek to you" to "if it's Greek to you" or "if it is Greek to you" in the http://twitter.com/OKnesset bio.
