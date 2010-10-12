@@ -17,6 +17,19 @@ python-django-doc python-psycopg2
 
 This was tested on Ubuntu 9.10 Server (Karmic Koala)
 
+Packages tested on Ubuntu 10.04:
+
+python2.6-dev
+python2.6
+git-core
+git-gui
+git-doc
+python-django
+python-django-doc
+python-psycopg2
+python-setuptools
+python-imaging
+
 h3. Switching from sqlite3 to postgres or mysql 
 
 Note that if you've tried the system with sqlite3 and you now want to move to a real database such as PostgreSQL, or perhaps to MySQL, you will need to do the following:
