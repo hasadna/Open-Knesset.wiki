@@ -182,3 +182,11 @@ The main json legs file for lobbyists will look like this:
     }
 ]
 ~~~
+
+The above json outputs a lobbyists.json file with all the aggregated data.
+
+We will run it using legs.jar lobbyists.json --log log.txt
+
+The log file will contain a log in a concise and clear format with log levels etc.
+
+Optional - add actions in the json file which output to the log
