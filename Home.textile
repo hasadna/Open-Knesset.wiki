@@ -1,5 +1,7 @@
 *Welcome to the Open-Knesset wiki!*
 
+We also have docs in readthedocs, please look there as well.. We don't have clear guidelines about where to put your docs. ReadTheDocs is using sphinx which is a bit harder to use then the GitHub wiki. However, ReadTheDocs (Sphinx) has a lot more features and produces much nicer docs.
+
 The project's goal is to make the Israeli Knesset more transparent, by using knesset members' voting data available from the knesset web site, but presenting it in a simpler and more exploratory way. In addition, users will be able to share their opinion on specific votes, members, parties, etc.
 
 The first phase uses data collected from "the Knesset website":http://www.knesset.gov.il/vote/heb/vote_search.asp (using a crawler) to show basic statistics of members and parties of the Knesset.
