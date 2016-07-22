@@ -17,10 +17,10 @@
 * this is based on open knesset code that looks for member names in the protocol. This process works for most cases, but there might be problems with Knesset members that have names with different spellings.
 
 #### find private proposal proposers by order of appearance in the text
-* only works for private proposal laws, not for all laws.
-* sorts the Knesset members which proposed the law by order of appearance in the law text. 
 * http://data.obudget.org/queries/605/source#table
 * change `member_id=943` to the id of the mk you want to investigate. See _getting memeber id_ query below.
+* only works for private proposal laws, not for all laws.
+* sorts the Knesset members which proposed the law by order of appearance in the law text. 
 
 #### getting member id
 * in other queries you might need the ID of the Knesset Member (MK)
