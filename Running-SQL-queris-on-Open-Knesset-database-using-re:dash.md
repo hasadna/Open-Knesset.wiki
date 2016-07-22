@@ -1,0 +1,30 @@
+[re:dash](http://redash.io/) allows to run SQL queries on the Open Knesset database.
+
+##  Warning! 
+###### Official Knesset Data which we depend on might be unreliable and open to interpretation.
+###### Queries might show wrong data, depending on the interpretation of the data.
+
+## some useful queries:
+
+#### how many times MK spoke in committee meetings
+* http://data.obudget.org/queries/604/source#table
+* change `member_id=943` to the id of the mk you want to investigate. See _getting memeber id_ query below.
+* `protocolpart.header LIKE '%נאוה בוקר%' or protocolpart.header LIKE '%נוה בוקר%'` - change to the mk name, including alternate spellings, you an add more or protocolpart.header parts if there are more alternate names.
+
+#### all meetings an MK attended
+* http://data.obudget.org/queries/608/source#table
+* change `mks_attended.member_id = 943` to the mk ID you want to check. See _getting memeber id_ query below.
+* this is based on open knesset code that looks for member names in the protocol. This process works for most cases, but there might be problems with Knesset members that have names with different spellings.
+
+#### find private proposal proposers by order of appearance in the text
+* only works for private proposal laws, not for all laws.
+* sorts the Knesset members which proposed the law by order of appearance in the law text. 
+* http://data.obudget.org/queries/605/source#table
+* change `member_id=943` to the id of the mk you want to investigate. See _getting memeber id_ query below.
+
+#### getting member id
+* in other queries you might need the ID of the Knesset Member (MK)
+* you can get it by going to the member's page on open knesset
+* then the member id is in the url:
+* https://oknesset.org/member/943/
+* `member/943/`
