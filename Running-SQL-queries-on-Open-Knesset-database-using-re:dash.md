@@ -10,6 +10,7 @@
 * http://data.obudget.org/queries/604/source#table
 * change `member_id=943` to the id of the mk you want to investigate. See _getting memeber id_ query below.
 * `protocolpart.header LIKE '%נאוה בוקר%' or protocolpart.header LIKE '%נוה בוקר%'` - change to the mk name, including alternate spellings, you an add more or protocolpart.header parts if there are more alternate names.
+* you can use _getting all MK names_ query below to get all the alternative spellings of the MK name.
 
 #### all meetings an MK attended
 * http://data.obudget.org/queries/608/source#table
@@ -21,6 +22,10 @@
 * change `member_id=943` to the id of the mk you want to investigate. See _getting memeber id_ query below.
 * only works for private proposal laws, not for all laws.
 * sorts the Knesset members which proposed the law by order of appearance in the law text. 
+
+#### getting all MK names
+* http://data.obudget.org/queries/615/source
+* returns all known alternative spellings of the MK name
 
 #### getting member id
 * in other queries you might need the ID of the Knesset Member (MK)
