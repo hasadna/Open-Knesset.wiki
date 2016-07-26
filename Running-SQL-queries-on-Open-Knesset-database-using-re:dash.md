@@ -26,6 +26,8 @@
 #### getting all MK names
 * http://data.obudget.org/queries/615/source
 * returns all known alternative spellings of the MK name
+* By ID: http://data.obudget.org/queries/621/source?p_mk_id=756  (replace the number at the end)
+* By Name: http://data.obudget.org/queries/622/source?p_mk_name=יאיר לפיד (replace the name at the end. Note that the name has to be **exactly** as it appears here: https://oknesset.org/parties-members/20/)
 
 #### getting member id
 * in other queries you might need the ID of the Knesset Member (MK)
