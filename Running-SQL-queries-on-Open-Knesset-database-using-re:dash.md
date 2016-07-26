@@ -7,10 +7,15 @@
 ## some useful queries:
 
 #### how many times MK spoke in committee meetings
-* http://data.obudget.org/queries/604/source#table
+_http://data.obudget.org/queries/604/source#table_
 * change `member_id=943` to the id of the mk you want to investigate. See _getting memeber id_ query below.
 * `protocolpart.header LIKE '%נאוה בוקר%' or protocolpart.header LIKE '%נוה בוקר%'` - change to the mk name, including alternate spellings, you an add more or protocolpart.header parts if there are more alternate names.
 * you can use _getting all MK names_ query below to get all the alternative spellings of the MK name.
+
+_[http://data.obudget.org/queries/625/source?p_mk_names=יאיר לפיד,נאוה בוקר,ג`מאל זחאלקה](http://data.obudget.org/queries/625/source?p_mk_names=%D7%99%D7%90%D7%99%D7%A8%20%D7%9C%D7%A4%D7%99%D7%93,%D7%A0%D7%90%D7%95%D7%94%20%D7%91%D7%95%D7%A7%D7%A8,%D7%92%D7%9E%D7%90%D7%9C%20%D7%96%D7%97%D7%90%D7%9C%D7%A7%D7%94)_
+* Get all committees an MK spoke at, and how many times he/she did - for multiple MKs, by their name.
+* **Important:** name has to be **exactly** as it appears in the [List of MK Names](https://oknesset.org/parties-members/20/)
+
 
 #### all meetings an MK attended
 _http://data.obudget.org/queries/608/source#table_
