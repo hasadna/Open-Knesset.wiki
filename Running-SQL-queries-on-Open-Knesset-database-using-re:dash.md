@@ -32,10 +32,14 @@ _[http://data.obudget.org/queries/623/source?p_mk_names=נאוה בוקר,יאי
 * sorts the Knesset members which proposed the law by order of appearance in the law text. 
 
 #### getting all MK names
-* http://data.obudget.org/queries/615/source
+_http://data.obudget.org/queries/615/source_
 * returns all known alternative spellings of the MK name
-* By ID: http://data.obudget.org/queries/621/source?p_mk_id=756  (replace the number at the end)
-* By Name: http://data.obudget.org/queries/622/source?p_mk_name=יאיר%20לפיד (replace the name at the end. Note that the name has to be **exactly** as it appears in the[List of MK Names](https://oknesset.org/parties-members/20/))
+
+http://data.obudget.org/queries/621/source?p_mk_id=756  
+* Return by ID (replace the number at the end)
+_[http://data.obudget.org/queries/622/source?p_mk_name=יאיר לפיד](http://data.obudget.org/queries/622/source?p_mk_name=יאיר%20לפיד)_
+* By Name (replace the name at the end)
+* **Important:** Note that the name has to be **exactly** as it appears in the[List of MK Names](https://oknesset.org/parties-members/20/))
 
 #### getting member id
 * in other queries you might need the ID of the Knesset Member (MK)
