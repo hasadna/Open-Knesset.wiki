@@ -16,6 +16,8 @@
 * http://data.obudget.org/queries/608/source#table
 * change `mks_attended.member_id = 943` to the mk ID you want to check. See _getting memeber id_ query below.
 * this is based on open knesset code that looks for member names in the protocol. This process works for most cases, but there might be problems with Knesset members that have names with different spellings.
+* To get it by MK Name (excluding מליאה): http://data.obudget.org/queries/620/source?p_mk_name=אמיר אוחנה  (name has to be **exactly** as it appears here: https://oknesset.org/parties-members/20/)
+* To get a list of MKs, and how many times they were in committees (excluding מליאה): http://data.obudget.org/queries/623/source?p_mk_names=אמיר אוחנה, נאוה בוקר, יאיר לפיד   (names have to be **exactly** as they appear here: https://oknesset.org/parties-members/20/)
 
 #### find private proposal proposers by order of appearance in the text
 * http://data.obudget.org/queries/605/source#table
