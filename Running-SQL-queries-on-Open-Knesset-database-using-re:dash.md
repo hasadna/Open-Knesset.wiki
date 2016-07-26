@@ -16,8 +16,8 @@
 * http://data.obudget.org/queries/608/source#table
 * change `mks_attended.member_id = 943` to the mk ID you want to check. See _getting memeber id_ query below.
 * this is based on open knesset code that looks for member names in the protocol. This process works for most cases, but there might be problems with Knesset members that have names with different spellings.
-* To get it by MK Name (excluding מליאה): http://data.obudget.org/queries/620/source?p_mk_name=אמיר אוחנה  (name has to be **exactly** as it appears here: https://oknesset.org/parties-members/20/)
-* To get a list of MKs, and how many times they were in committees (excluding מליאה): http://data.obudget.org/queries/623/source?p_mk_names=אמיר אוחנה, נאוה בוקר, יאיר לפיד   (names have to be **exactly** as they appear here: https://oknesset.org/parties-members/20/)
+* To get it by MK Name (excluding מליאה): http://data.obudget.org/queries/620/source?p_mk_name=אמיר%20אוחנה  (name has to be **exactly** as it appears here: https://oknesset.org/parties-members/20/)
+* To get a list of MKs, and how many times they were in committees (excluding מליאה): http://data.obudget.org/queries/623/source?p_mk_names=אמיר%20אוחנה,%20נאוה%20בוקר,%20יאיר%20לפיד   (names have to be **exactly** as they appear here: https://oknesset.org/parties-members/20/)
 
 #### find private proposal proposers by order of appearance in the text
 * http://data.obudget.org/queries/605/source#table
@@ -29,7 +29,7 @@
 * http://data.obudget.org/queries/615/source
 * returns all known alternative spellings of the MK name
 * By ID: http://data.obudget.org/queries/621/source?p_mk_id=756  (replace the number at the end)
-* By Name: http://data.obudget.org/queries/622/source?p_mk_name=יאיר לפיד (replace the name at the end. Note that the name has to be **exactly** as it appears here: https://oknesset.org/parties-members/20/)
+* By Name: http://data.obudget.org/queries/622/source?p_mk_name=יאיר%20לפיד (replace the name at the end. Note that the name has to be **exactly** as it appears here: https://oknesset.org/parties-members/20/)
 
 #### getting member id
 * in other queries you might need the ID of the Knesset Member (MK)
