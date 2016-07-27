@@ -10,6 +10,7 @@
 _[A Sample Query](http://data.obudget.org/queries/626/source?p_mk_names=%D7%98%D7%9C%D7%91%20%D7%90%D7%91%D7%95%20%D7%A2%D7%A8%D7%90%D7%A8,%D7%A0%D7%95%D7%A8%D7%99%D7%AA%20%D7%A7%D7%95%D7%A8%D7%9F,%D7%90%D7%9E%D7%99%D7%A8%20%D7%90%D7%95%D7%97%D7%A0%D7%94,%D7%90%D7%91%D7%A8%D7%94%D7%9D%20%D7%A0%D7%92%D7%95%D7%A1%D7%94,%D7%90%D7%99%D7%9C%20%D7%91%D7%9F-%D7%A8%D7%90%D7%95%D7%91%D7%9F,%D7%99%D7%A4%D7%A2%D7%AA%20%D7%A9%D7%90%D7%A9%D7%90%20%D7%91%D7%99%D7%98%D7%95%D7%9F,%D7%9E%D7%99%D7%9B%D7%90%D7%9C%20%D7%90%D7%95%D7%A8%D7%9F,%D7%A0%D7%90%D7%95%D7%94%20%D7%91%D7%95%D7%A7%D7%A8)_
 * Get all committees an MK(s) spoke at, spoke at only once during meeting, and attended. ratios are calculated.
 * **Important:** name has to be **exactly** as it appears in the [List of MK Names](https://oknesset.org/parties-members/20/)
+
 _[http://data.obudget.org/queries/630/source?p_from_date=2016-05-22&p_to_date=2016-08-07](http://data.obudget.org/queries/630/source?p_from_date=2016-05-22&p_to_date=2016-08-07)_
 * Data for all Current MKs.
 * Data is filtered between dates (yyyy-mm-dd).
@@ -39,8 +40,9 @@ _[http://data.obudget.org/queries/623/source?p_mk_names=נאוה בוקר,יאי
 * **Important:** names have to be **exactly** as they appear in the [List of MK Names](https://oknesset.org/parties-members/20/)
 
 #### find private proposal proposers by order of appearance in the text
-* http://data.obudget.org/queries/605/source#table
-* change `member_id=943` to the id of the mk you want to investigate. See _getting memeber id_ query below.
+
+_http://data.obudget.org/queries/605/source#table_
+* change `member_id=943` to the id of the mk you want to investigate. See _getting member id_ query below.
 * only works for private proposal laws, not for all laws.
 * sorts the Knesset members which proposed the law by order of appearance in the law text. 
 
@@ -48,8 +50,9 @@ _[http://data.obudget.org/queries/623/source?p_mk_names=נאוה בוקר,יאי
 _http://data.obudget.org/queries/615/source_
 * returns all known alternative spellings of the MK name
 
-http://data.obudget.org/queries/621/source?p_mk_id=756  
+_http://data.obudget.org/queries/621/source?p_mk_id=756_
 * Return by ID (replace the number at the end)
+
 _[http://data.obudget.org/queries/622/source?p_mk_name=יאיר לפיד](http://data.obudget.org/queries/622/source?p_mk_name=יאיר%20לפיד)_
 * By Name (replace the name at the end)
 * **Important:** Note that the name has to be **exactly** as it appears in the[List of MK Names](https://oknesset.org/parties-members/20/))
