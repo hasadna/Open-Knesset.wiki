@@ -7,7 +7,7 @@
 ## some useful queries:
 
 #### Ratio of speaking/attending committee meetings
-_[A Sample Query](http://data.obudget.org/queries/626/source?p_mk_names=%D7%98%D7%9C%D7%91%20%D7%90%D7%91%D7%95%20%D7%A2%D7%A8%D7%90%D7%A8,%D7%A0%D7%95%D7%A8%D7%99%D7%AA%20%D7%A7%D7%95%D7%A8%D7%9F,%D7%90%D7%9E%D7%99%D7%A8%20%D7%90%D7%95%D7%97%D7%A0%D7%94,%D7%90%D7%91%D7%A8%D7%94%D7%9D%20%D7%A0%D7%92%D7%95%D7%A1%D7%94,%D7%90%D7%99%D7%9C%20%D7%91%D7%9F-%D7%A8%D7%90%D7%95%D7%91%D7%9F,%D7%99%D7%A4%D7%A2%D7%AA%20%D7%A9%D7%90%D7%A9%D7%90%20%D7%91%D7%99%D7%98%D7%95%D7%9F,%D7%9E%D7%99%D7%9B%D7%90%D7%9C%20%D7%90%D7%95%D7%A8%D7%9F,%D7%A0%D7%90%D7%95%D7%94%20%D7%91%D7%95%D7%A7%D7%A8)_
+_[http://data.obudget.org/queries/626/source?p_mk_names=mk,names,separated by,commas](http://data.obudget.org/queries/626/source?p_mk_names=%D7%98%D7%9C%D7%91%20%D7%90%D7%91%D7%95%20%D7%A2%D7%A8%D7%90%D7%A8,%D7%A0%D7%95%D7%A8%D7%99%D7%AA%20%D7%A7%D7%95%D7%A8%D7%9F,%D7%90%D7%9E%D7%99%D7%A8%20%D7%90%D7%95%D7%97%D7%A0%D7%94,%D7%90%D7%91%D7%A8%D7%94%D7%9D%20%D7%A0%D7%92%D7%95%D7%A1%D7%94,%D7%90%D7%99%D7%9C%20%D7%91%D7%9F-%D7%A8%D7%90%D7%95%D7%91%D7%9F,%D7%99%D7%A4%D7%A2%D7%AA%20%D7%A9%D7%90%D7%A9%D7%90%20%D7%91%D7%99%D7%98%D7%95%D7%9F,%D7%9E%D7%99%D7%9B%D7%90%D7%9C%20%D7%90%D7%95%D7%A8%D7%9F,%D7%A0%D7%90%D7%95%D7%94%20%D7%91%D7%95%D7%A7%D7%A8)_
 * Get all committees an MK(s) spoke at, spoke at only once during meeting, and attended. ratios are calculated.
 * **Important:** name has to be **exactly** as it appears in the [List of MK Names](https://oknesset.org/parties-members/20/)
 
