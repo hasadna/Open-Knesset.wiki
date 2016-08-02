@@ -46,6 +46,10 @@ _[http://data.obudget.org/queries/623/source?p_mk_names=נאוה בוקר,יאי
 * Use this Query, to get a list of MKs, and how many times they attended all committees (excluding מליאה)
 * **Important:** names have to be **exactly** as they appear in the [List of MK Names](https://oknesset.org/parties-members/20/)
 
+#### Missing Protocols Data
+_http://data.obudget.org/queries/642/source?p_from_date=2015-03-30&p_to_date=2016-08-07_
+* Between given dates, for every committee, return number of known meetings (from events_event table) and number of meetings without a protocol (not found also in committees_committeemeeting).
+
 #### Queries Regarding Voting
 http://data.obudget.org/queries/641/source?p_from_date=2016-05-22&p_to_date=2016-08-07
 * Get all current MKs between date range that voted against the coalition
@@ -76,8 +80,8 @@ _[http://data.obudget.org/queries/622/source?p_mk_name=יאיר לפיד](http:/
 * https://oknesset.org/member/943/
 * `member/943/`
 
-### Getting MK Committee Membership
+#### Getting MK Committee Membership
 _http://data.obudget.org/queries/640/source_
 * Original date is in a hard to use format in sql queries.
 * This table reorders the data as committee, member, and is_member column with true/false value
-* UNION of data from MK membership table and MK chairpersonship table
+* UNION of data from MK membership table and MK chairperson-ship table
