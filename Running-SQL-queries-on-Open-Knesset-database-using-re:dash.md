@@ -75,3 +75,9 @@ _[http://data.obudget.org/queries/622/source?p_mk_name=יאיר לפיד](http:/
 * then the member id is in the url:
 * https://oknesset.org/member/943/
 * `member/943/`
+
+### Getting MK Committee Membership
+_http://data.obudget.org/queries/640/source_
+* Original date is in a hard to use format in sql queries.
+* This table reorders the data as committee, member, and is_member column with true/false value
+* UNION of data from MK membership table and MK chairpersonship table
