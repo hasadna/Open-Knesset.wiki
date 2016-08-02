@@ -27,6 +27,13 @@ _[http://data.obudget.org/queries/625/source?p_mk_names=יאיר לפיד,נאו
 
 
 #### all meetings an MK attended
+
+_http://data.obudget.org/queries/639/source?p_from_date=2016-05-22&p_to_date=2016-08-08_
+* For each Committee and each MK, the query returns the number of meetings attended, total number of meetings, ratio, and whether MK is a committee member (or chairperson)
+* All Current MKs
+* Plenum Excluded
+* Date Range as parameter
+
 _http://data.obudget.org/queries/608/source#table_
 * change `mks_attended.member_id = 943` to the mk ID you want to check. See _getting memeber id_ query below.
 * this is based on open knesset code that looks for member names in the protocol. This process works for most cases, but there might be problems with Knesset members that have names with different spellings.
