@@ -46,6 +46,11 @@ _[http://data.obudget.org/queries/623/source?p_mk_names=נאוה בוקר,יאי
 * Use this Query, to get a list of MKs, and how many times they attended all committees (excluding מליאה)
 * **Important:** names have to be **exactly** as they appear in the [List of MK Names](https://oknesset.org/parties-members/20/)
 
+#### Queries Regarding Voting
+http://data.obudget.org/queries/641/source?p_from_date=2016-05-22&p_to_date=2016-08-07
+* Get all current MKs between date range that voted against the coalition
+
+
 #### find private proposal proposers by order of appearance in the text
 
 _http://data.obudget.org/queries/605/source#table_
