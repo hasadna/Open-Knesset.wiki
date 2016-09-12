@@ -46,6 +46,13 @@ _[http://data.obudget.org/queries/623/source?p_mk_names=נאוה בוקר,יאי
 * Use this Query, to get a list of MKs, and how many times they attended all committees (excluding מליאה)
 * **Important:** names have to be **exactly** as they appear in the [List of MK Names](https://oknesset.org/parties-members/20/)
 
+#### all meetings two or more MKs attended together
+_[http://data.obudget.org/queries/719?source?p_mk_names=נאוה בוקר,יאיר לפיד,אמיר אוחנה]
+(http://data.obudget.org/queries/719?source?p_mk_names=נאוה בוקר%20יאיר לפיד%20אמיר אוחנה)_
+* Use this Query, which receives a list of MK names as input, to get committees in which 2 or more of the given MKs attended (excluding מליאה)
+* In case the user gave more than 2 MK names, the results will appear in descending order starting with the committees containing the most relevant MKs.
+* **Important:** name has to be **exactly** as it appears in the [List of MK Names](https://oknesset.org/parties-members/20/)
+
 #### Missing Protocols Data
 _http://data.obudget.org/queries/642/source?p_from_date=2015-03-30&p_to_date=2016-08-07_
 * Between given dates, for every committee, return number of known meetings (from events_event table) and number of meetings without a protocol (not found also in committees_committeemeeting).
